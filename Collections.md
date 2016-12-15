@@ -126,9 +126,29 @@ Map
 
 > **Sorting Element**
 
+      // Comparison - Objects that are equal shall have the same hashCode
+          boolean equals(Object o)
+          int hashCode()
 
+         Collections.sort()
+         Comparable vs Comparator
 
 
 > **Removing Elements**
+
+
+
+> **Converting Arrays to List and List to Arrays**
+   
+    Converting List to Array
+    String[] strArray2 = lst.toArray(new String[0]);
+
+    Converting List to Array
+     List<String> lst = Arrays.asList(strs);
+
+
+
+
+
 
 
