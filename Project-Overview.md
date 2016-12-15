@@ -34,3 +34,32 @@ As an experienced professional, you must be aware of type of project you are wor
 
 
 
+**Typical SDLC Life Cycle of a Developer**
+
+Requirements
+
+High Level Design Documents
+
+Low Level Design Documents
+
+Unit Test Case preparation
+
+Coding
+
+Unit Testing and bug fixing
+
+Testing and bug fixing
+
+User Acceptance Testing
+
+Pre Production & Performance Testing
+
+Raising Change Request and CAB Meeting
+
+Build and Deployment in Production
+
+Sanity Check and Deploy in Load Balancing Server
+
+Go Live/Roll Back Change
+
+
