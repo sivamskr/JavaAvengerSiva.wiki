@@ -1,3 +1,5 @@
+In this section, let us see the basics of collections API.
+
 The collection package is comprised of three things
 * interfaces
 * classes
@@ -24,38 +26,51 @@ Collections store reference of objects of any types. So  Primitive types are aut
 * isEmpty
 
 
-**Adding Elements**
+> **Adding Elements**
 
 Collection
 
   
 ***
-      Collection<String> collection = new ArrayList<>();
-	    collection.add("a");
-	    collection.add("b");
-	    collection.add("c");
-	    
+    Collection<String> collection = new ArrayList<>();
+	collection.add("a");
+	collection.add("b");
+	collection.add("c");    
 
 ***
 
 Map
 
 ***
-
-	    
-           Map<String, String> map = new HashMap<String, String>(); 
-	    map.put("a", "x");
-	    map.put("b", "y");
-	    map.put("c", "z");
+    Map<String, String> map = new HashMap<String, String>(); 
+    map.put("a", "x");
+    map.put("b", "y");
+    map.put("c", "z");
 
 
 ***
 
 
-**Iterating through Elements**
+> **Iterating through Elements**
+
 Collection
 
+      //classic for loop
+      for (int i = 0; i < collection.length; i++) {
+          type array_element = collection.get(index);
+      }
 
+      //enhanced for loop
+      for (iterable_type iterable_element : collection) {
+
+       }
+
+      // Iterator hasNext()/next():
+      for (Iterator iterator = collection.iterator(); iterator.hasNext();) {
+          type type = (type) iterator.next();   
+       }
+
+      
 Map
        
        
@@ -105,9 +120,15 @@ Map
       
 
 
-**Reversing Elements**
-
-**Sorting Element**
+> **Reversing Elements**
 
 
-**Removing Elements**
+
+> **Sorting Element**
+
+
+
+
+> **Removing Elements**
+
+
