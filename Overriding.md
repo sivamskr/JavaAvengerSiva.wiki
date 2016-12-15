@@ -2,7 +2,7 @@
 
 You cannot reduce the visibility of a method
 
-class SuperClass {
+    class SuperClass {
 	static void staticprint() {
 		System.out.println("Super");
 	}
@@ -11,9 +11,9 @@ class SuperClass {
 		System.out.println("Super");
 	}
 
-}
+   }
 
-class SubClass extends SuperClass {
+    class SubClass extends SuperClass {
 	static void staticprint() {
 		System.out.println("Sub");
 	}
