@@ -41,6 +41,7 @@ Collection
 Map
 
 ***
+
 	    
            Map<String, String> map = new HashMap<String, String>(); 
 	    map.put("a", "x");
@@ -59,6 +60,7 @@ Map
        
        
 ***
+**key Set using For Each Loop**
 
        //1. Get the Key Set
        //2. for each key Set , get Values from key
@@ -69,6 +71,7 @@ Map
        }
 
 ***
+**key Set using For Iterator**
 
        //1. Get the Key Set
        //2. Iterate through the key Set
@@ -82,9 +85,23 @@ Map
         }
 
 ***
+**Entry Set using for each**
+   
+      Set<Map.Entry<String, String>> entrySet = map.entrySet();
+      for (Entry entry : entrySet) {
+          System.out.println("key: " + entry.getKey() + " value: " + entry.getValue());
+       }
+***
+**Entry Set using iterator**
 
+          Set<Map.Entry<String, String>> entrySet1 = map.entrySet();
+          Iterator<Entry<String, String>> entrySetIterator = entrySet1.iterator();
+          while (entrySetIterator.hasNext()) {
+                Entry entry = entrySetIterator.next();
+                System.out.println("key: " + entry.getKey() + " value: " + entry.getValue());
+           }
 
-
+***
       
 
 
