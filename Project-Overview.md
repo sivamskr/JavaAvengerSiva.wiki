@@ -63,3 +63,11 @@ Sanity Check and Deploy in Load Balancing Server
 Go Live/Roll Back Change
 
 
+
+***
+
+SDLC Models
+
+Though there are different SDLC models in theory, most of the projects follow following 2 types of models
+* Water Fall
+* Agile
