@@ -1,5 +1,42 @@
 Welcome to the Java Avenger Series!
 
+In this series, I will discuss on the following
+
+**Java/Java EE**
+* Core java
+* JSP/Servlets
+* MVC
+* Design Pattern
+
+**Frameworks**
+* Spring
+* Struts
+* JSF
+
+**Database**
+* JDBC
+* Hibernate(ORM)
+
+**Web Services**
+* JAX- WS
+* JAX- RS
+
+**Project Management**
+* Ant
+* Maven
+
+**User Interface**
+* HTML, CSS, JavaScript
+* JQuery
+* AngularJS
+
+
+
+
+
+
+
+
 
 
 
@@ -9,16 +46,10 @@ Welcome to the Java Avenger Series!
 **References**
 
 http://stackoverflow.com/
-
 https://www.tutorialspoint.com
-
 http://www.java2s.com
-
 http://crunchify.com 
-
 www.java67.com
-
 http://javahungry.blogspot.com
-
 http://mrbool.com/
 
