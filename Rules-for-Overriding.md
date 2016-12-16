@@ -1,0 +1,141 @@
+**Overriding rules  - Access Modifiers**
+
+
+**You can use the same static/private methods in the sub classes**
+
+	class SuperClass {
+		static void staticprint() {
+			System.out.println("Super");
+		}
+	}
+
+	class SubClass extends SuperClass {
+		static void staticprint() {
+			System.out.println("Sub");
+		}
+	}
+
+	class SuperClass {
+		private void print() {
+			System.out.println("Super");
+		}
+	}
+
+	class SubClass extends SuperClass {
+		private void print() {
+			System.out.println("Super");
+		}
+	}
+
+       
+**Cannot reduce the visibility of the inherited method from SuperClass**
+
+	class SuperClass {
+		public void print() {
+			System.out.println("Super");
+		}
+	}
+
+	class SubClass extends SuperClass {
+		private void print() {
+			System.out.println("Super");
+		}
+	}
+
+**Instance method cannot override the static method from SuperClass**
+
+	class SuperClass {
+		static void staticprint() {
+			System.out.println("Super");
+		}
+	}
+
+	class SubClass extends SuperClass {
+		void staticprint() {
+			System.out.println("Sub");
+		}
+	}
+
+**Static method cannot hide the instance method from SuperClass**
+
+	class SuperClass {
+		void staticprint() {
+			System.out.println("Super");
+		}
+	}
+
+	class SubClass extends SuperClass {
+		static void staticprint() {
+			System.out.println("Sub");
+		}
+	}
+
+**When you increase the visibility through overriding, the super class reference cannot access the private methods**
+
+			package com.java.avenger.siva;
+			
+			public class Course {
+				public static void main(String[] args) {
+					SuperClass sc = new SubClass();
+					// sc reference Cannot call the print()
+				}
+			}
+			
+			/*
+			 * private void print() { System.out.println("Super"); }
+			 */
+			
+			class SuperClass {
+				private void print() {
+					System.out.println("Super");
+				}
+			}
+			
+			class SubClass extends SuperClass {
+				public void print() {
+					System.out.println("Super");
+				}
+			}
+            
+
+
+
+
+***
+
+
+**Why is that we can't reduce the visibility but can increase it?**
+
+			class Super {
+				public void method() {
+			
+				}
+			}
+			
+			class Sub extends Super {
+				@Override
+				protected void method() {
+					// ...
+				}
+			}
+			
+			/*Suppose that you would  have another class, in another package, where you use these classes: */
+			Super a = new Sub();
+			
+			// Should this be allowed or not?
+			a.method();
+
+      
+To check whether a method call is allowed or not, the compiler looks at the type of the variable you call it on.  The type of the variable a is Super. But the actual object that a refers to is a Sub, and there the method is protected, so you would say it should not be allowed to call the method from an unrelated class outside the package. To solve this strange situation, it's made forbidden to make overridden methods less visible.
+
+Note that the other way around (making a method more visible) doesn't lead to the same problem
+
+***
+
+**Is it good practice override methods with a higher visibility?**
+
+One reason to do this is if you have a method you need to override elsewhere in your project and the current scope does not allow you to. Typically when using default instead of protected.
+
+By creating a new sub class in the right package elsewhere in your project with revised scope, you can then create an anonymous class in your code where you need it as you are now allowed to override the troublesome method instead of having to do with reflection (which makes for quite unreadable code).
+
+This is also a reason for library classes never to be final because then you cannot do things like this.
