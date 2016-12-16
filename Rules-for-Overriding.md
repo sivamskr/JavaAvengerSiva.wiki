@@ -1,3 +1,11 @@
+**Overriding**
+If a subclass wants to give a specific implementation of a method in subclass, then we use the overriding concept to give specific implementation.
+
+* Only method name and parameters are considered for overriding
+
+
+
+
 **Overriding rules**
 
 
