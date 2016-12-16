@@ -1,4 +1,4 @@
-**Overriding rules  - Access Modifiers**
+**Overriding rules**
 
 
 **1. private, static and final method can not be overridden in Java**
