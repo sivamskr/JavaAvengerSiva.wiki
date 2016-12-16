@@ -1,7 +1,23 @@
 **Overriding rules  - Access Modifiers**
 
 
-**You can use the same static/private methods in the sub classes**
+**1. private, static and final method can not be overridden in Java**
+***
+**Cannot override the final method from SuperClass**
+
+		class SuperClass {
+			final void print() {
+				System.out.println("Super");
+			}		
+		}
+		
+		class SubClass extends SuperClass {
+			public void print() {
+				System.out.println("Super");
+			}		
+		}
+***
+**But You can use the same static/private methods(Re declare) in the sub classes**
 
 	class SuperClass {
 		static void staticprint() {
@@ -27,8 +43,8 @@
 		}
 	}
 
-       
-**Cannot reduce the visibility of the inherited method from SuperClass**
+***       
+**2.Cannot reduce the visibility of the inherited method from SuperClass**
 
 	class SuperClass {
 		public void print() {
@@ -41,8 +57,8 @@
 			System.out.println("Super");
 		}
 	}
-
-**Instance method cannot override the static method from SuperClass**
+***
+**3.Instance method cannot override the static method from SuperClass**
 
 	class SuperClass {
 		static void staticprint() {
@@ -55,8 +71,8 @@
 			System.out.println("Sub");
 		}
 	}
-
-**Static method cannot hide the instance method from SuperClass**
+***
+**4.Static method cannot hide the instance method from SuperClass**
 
 	class SuperClass {
 		void staticprint() {
@@ -69,22 +85,17 @@
 			System.out.println("Sub");
 		}
 	}
+***
+**5.When you increase the visibility through overriding, the super class reference cannot access the private methods**
 
-**When you increase the visibility through overriding, the super class reference cannot access the private methods**
-
-			package com.java.avenger.siva;
-			
+			package com.java.avenger.siva;			
 			public class Course {
 				public static void main(String[] args) {
 					SuperClass sc = new SubClass();
 					// sc reference Cannot call the print()
 				}
-			}
-			
-			/*
-			 * private void print() { System.out.println("Super"); }
-			 */
-			
+			}			
+					
 			class SuperClass {
 				private void print() {
 					System.out.println("Super");
@@ -97,12 +108,33 @@
 				}
 			}
             
+***
+**6.Covariant Return Type**
 
+Tt is possible to override method by changing the return type if subclass overrides any method whose return type is Non-Primitive but it changes its return type to subclass type
+		class SuperClass {
+			public SuperClass print() {
+				System.out.println("Super");
+				return null;
+			}		
+		}
+		
+		class SubClass extends SuperClass {
+			@Override
+			public SubClass print() {
+				System.out.println("Super");
+				return null;
+			}		
+		}
 
+***
+**7. Same or No Checked Exception but any Unchecked Exceptions Allowed***
+
+* Subclass overridden method can declare same, subclass exception or no checked exception 
+* It may happen that overriding method implementation may throw run time exception because of its implementation so any unchecked exceptions are allowed 
 
 
 ***
-
 
 **Why is that we can't reduce the visibility but can increase it?**
 
