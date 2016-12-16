@@ -111,7 +111,8 @@
 ***
 **6.Covariant Return Type**
 
-Tt is possible to override method by changing the return type if subclass overrides any method whose return type is Non-Primitive but it changes its return type to subclass type
+It is possible to override method by changing the return type if subclass overrides any method whose return type is Non-Primitive but it changes its return type to subclass type
+
 		class SuperClass {
 			public SuperClass print() {
 				System.out.println("Super");
