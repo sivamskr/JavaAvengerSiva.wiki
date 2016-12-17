@@ -1,11 +1,38 @@
 What are different implementations available?
 
+* ArrayList
+* LinkeList
+* Vector *
+* HashSet
+* LinkedHashSet
+* TreeSet
+* HashMap
+* LinkedHashMap
+* HashTable *
 
+**Benefit of generics in Collections?**
+If you try to add any element of other type it throws compile time error to avoid ClassCastException at Runtime
 
-How does Set avoid storing duplicates?
+How to Remove Duplicates from ArrayList?
+
+       
+When to use ArrayList and When to use LinkeList?
+
+How does **Set **avoid storing duplicates?
 
 Internal Implementation of each class
 
+
+
+
+
+How does HashMap work?
+
+What will happen if we put a key object in a HashMap which is already there?
+
+if you put the same key again then it will replace the old mapping because HashMap doesn't allow duplicate keys. The Same key will result in the same hashcode and will end up at the same position in the bucket.
+
+ Each bucket contains a linked list of Map.Entry object, which contains both Key and Value. Now Java will take the Key object from each entry and compare with this new key using equals() method, if that return true then value object in that entry will be replaced by new value.
 
 How to use them?
 
