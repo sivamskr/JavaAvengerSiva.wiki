@@ -16,31 +16,28 @@ If you try to add any element of other type it throws compile time error to avoi
 
 How to Remove Duplicates from ArrayList?
 
-			import java.util.ArrayList;
-			import java.util.LinkedHashSet;
-			import java.util.List;
-			import java.util.Set;
-			
-			public class Demo {
-				public static void main(String args[]) {
-					// creating ArrayList with duplicate elements
+Its simple as we can store in any of the Set implementation classes as they don't allow duplicates. 	
+	
 					List<Integer> arraylist = new ArrayList<Integer>();
 					arraylist.add(5);
 					arraylist.add(7); // duplicate
 					arraylist.add(7);
 					arraylist.add(11);
-					System.out.println("list of prime numbers : " + arraylist);
+					
+
 					// LinkedHashSet will guaranteed the order and since it's set
 					// it will not allow us to insert duplicates.
+
 					Set<Integer> arraylistWithoutDuplicates = new LinkedHashSet<Integer>(arraylist);
-					arraylist.clear(); // copying elements but without any duplicates
+					
+                                        arraylist.clear(); // copying elements but without any duplicates
 					arraylist.addAll(arraylistWithoutDuplicates);
 					System.out.println("list of arraylist without duplicates : " + arraylist);
 			
 				}
 			}
 
-When to use ArrayList and When to use LinkeList?
+When to use ArrayList and When to use LinkedList?
 
 How does **Set **avoid storing duplicates?
 
