@@ -39,6 +39,35 @@ Its simple as we can store in any of the Set implementation classes as they don'
 
 When to use ArrayList and When to use LinkedList?
 
+Convert Arrays to ArrayList and viceversa?
+
+		List<String> stockList = new ArrayList<String>();
+		stockList.add("stock1");
+		stockList.add("stock2");
+		
+		String[] stockArr = new String[stockList.size()];
+		stockArr = stockList.toArray(stockArr);
+		
+		for(String s : stockArr)
+		    System.out.println(s); 
+        
+
+
+What is wrong with this conversion
+
+     String [] stockArr1 = (String[]) stockList.toArray();		
+     System.out.println(stockArr1);
+
+Exception in thread "main" java.lang.ClassCastException: [Ljava.lang.Object; cannot be cast to [Ljava.lang.String;
+
+     System.out.println(stockList.toArray());  -[Ljava.lang.Object;@15db9742]
+
+     String [] stockArr2 = (String[]) stockList.toArray(new String[0]);
+      System.out.println(stockArr2);  -[Ljava.lang.String;@6d06d69]
+		for(String s : stockArr2)
+		    System.out.println(s);
+	
+
 How does **Set **avoid storing duplicates?
 
 Internal Implementation of each class
