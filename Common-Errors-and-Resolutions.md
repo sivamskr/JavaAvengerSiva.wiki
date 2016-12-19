@@ -13,5 +13,6 @@ Is Java “pass-by-reference” or “pass-by-value”?
 Java is always pass-by-value as the references are passed by value
 
 
-
+What is a NullPointerException, and how do I fix it?
+NullPointerExceptions are exceptions that occur when you try to use a reference that points to no location in memory (null) as though it were referencing an object. Calling a method on a null reference or trying to access a field of a null reference will trigger a NullPointerException.
 
