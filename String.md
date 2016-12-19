@@ -7,6 +7,11 @@ Difference between == and equals() method ?
 
 Immutable and how to make Immutable Class
 
+
+* Stop modifying through inheritance :class as final so it can’t be extended
+* Inaccessible variables: all fields private 
+* Setting Values :initialize all the fields via a constructor and provide no setters
+
 String vs StringBuilder vs String Buffer
 
 
