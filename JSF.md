@@ -1,0 +1,47 @@
+**JSF - What is?**
+
+Component based framework
+
+**Life Cycle**  **(RAP UI)**
+
+		Restore view          (Builds view, wires event handlers and validators and stores in FacesContext instance)
+		Apply request values  (uses decode method to extract its new value from the request )
+		--- Process Events  ----               ***Render response***
+
+		Process validation    (processes all validators registered on component )
+		--- Process Events  ----               ***Render response***
+          
+		Update model values   (will update the bean properties corresponding to input )
+		--- Process Events  ----               ***Render response***
+
+		Invoke application    (application-level events, such as submitting a form )
+		--- Process Events  ----               ***Render response***
+
+
+
+JSF Version
+
+      1.X
+      2.X
+
+JSF implementations
+
+          Mojarra - Oracle's reference implementation (RI), standard part of e.g. WildFly
+          MyFaces - Apache's alternative, standard part of e.g. TomEE
+
+JSF component/utility libraries
+
+		PrimeFaces  - component library, based on jQuery + jQuery UI
+		OmniFaces  - utility library, compatible with any JSF component library
+		RichFaces  - component library, based on jQuery + custom UI
+		IceFaces  - component library, clone of PrimeFaces 2.x + some enhanced components
+		Tomahawk - component library, basic extensions to standard JSF, e.g. tableless radio buttons
+		Trinidad - component library, enhanced extensions to standard JSF + custom JS/ajax
+		OpenFaces  - component library, based on custom JS/ajax + custom UI
+
+
+Managed Bean vs Backing Bean
+
+As JSF is component based framework, all the UI elements are associated with a bean. A managed bean is a backing bean that has been registered with JSF (in faces-config.xml) and it automatically created (and optionally initialized) by JSF when it is needed
+
+Backing bean can be anything that is referenced by a form.
