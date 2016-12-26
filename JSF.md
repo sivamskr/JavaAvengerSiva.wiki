@@ -1,6 +1,6 @@
 **JSF - What is?**
 
-Component based framework
+     event-driven    Component based framework
 
 **Life Cycle**  **(RAP UI)**
 
