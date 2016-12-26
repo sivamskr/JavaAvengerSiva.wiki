@@ -40,8 +40,38 @@ JSF component/utility libraries
 		OpenFaces  - component library, based on custom JS/ajax + custom UI
 
 
+
+
+
+Tags
+
+        Core Tags
+        <%@ taglib uri="http://java.sun.com/jsf/core" prefix="f"%> 
+        HTML Tags 
+        <%@ taglib uri="http://java.sun.com/jsf/html" prefix="h"%> 
+
+How to Write
+
+       
+       <servlet-class> 
+               javax.faces.webapp.FacesServlet  
+                            </servlet-class> 
+       Mark the values in faces-config.xml
+
+       Write the navigation rules
+		<from-outcome>login</from-outcome>
+		<to-view-id>/main.jsp<to-view-id>
+		</navigation-case>
+		<navigation-case>
+
 Managed Bean vs Backing Bean
 
-As JSF is component based framework, all the UI elements are associated with a bean. A managed bean is a backing bean that has been registered with JSF (in faces-config.xml) and it automatically created (and optionally initialized) by JSF when it is needed
+As JSF is component based framework, all the UI elements are associated with a bean. 
+A Backing bean can be anything that is referenced by a form.
+A managed bean is a backing bean that has been registered with JSF (in faces-config.xml) and it automatically created (and optionally initialized) by JSF when it is needed
 
-Backing bean can be anything that is referenced by a form.
+
+		
+		FacesContext fc = FacesContext.getCurrentInstance();
+		String id = (String) fc.getExternalContext().getRequestParameterMap().get("id");
+
