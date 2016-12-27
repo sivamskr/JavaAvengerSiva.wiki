@@ -10,9 +10,27 @@ Object(instance of a class) is an entity of a Class used for a specific purpose
 
 ***
 
- (Class)  reference = new  (constructor)
+      (Class)  reference = new  (constructor)
 
 ***
+
+
+**ClassLoader in Java**
+
+
+     Bootstrap ClassLoader - JRE/lib/rt.jar
+     Extension ClassLoader - JRE/lib/ext or any directory denoted by java.ext.dirs
+     Application ClassLoader - CLASSPATH environment variable
+
+     It works on the principal of Delegation Hierarchy 
+
+**ClassNotFoundException Vs NoClassDefFoundError  (class is not found at run time)**
+
+`When you loading dynamically using Class.forName() or loadClass() or findSystemClass() methods, we get ClassNotFoundException. This is a checked exception and compiler forces you to catch the exception.`
+
+
+`When the class was available at compile time and not at run time, we get NoClassDefFoundError. This is an error and cannot be anticipated`
+
 
 
 **Class**
@@ -24,7 +42,74 @@ Object(instance of a class) is an entity of a Class used for a specific purpose
       + Inside class
       + Inside Method
       + Anonymous
-  
+
+
+`class Outer {`
+	`// private variable of the outer class`
+	`private int num = 5;`
+
+	`// Static Nested`
+	`static class Inner {`
+		`void msg() {`
+			`System.out.println("Static Nested");`
+		`}`
+	`}`
+
+	`// Class Local inner class`
+	`public class ClassLocalInner {`
+		`public int getNum() {`
+			`System.out.println("This is classlocal inner");`
+			`return num;`
+		`}`
+	`}`
+
+	`// Method Local inner class`
+	`void display() {`
+		`class Local {`
+			`void msg() {`
+				`System.out.println("");`
+			`}`
+		`}`
+		`Local l = new Local();`
+		`l.msg();`
+	`}`
+
+`}`
+
+`abstract class AnonymousInner {`
+	`public abstract void mymethod();`
+`}`
+
+`/**`
+ `* @author Sivakameswararao.M`
+ `*`
+ `*/`
+`public class Demo {`
+
+	`public static void main(String args[]) {`
+		`// Instantiating the outer class`
+		`Outer outer = new Outer();`
+
+		`// Instantiating the inner class`
+		`Outer.ClassLocalInner inner = outer.new ClassLocalInner();`
+
+		`// Instantiating the static nested class`
+		`Outer.Inner obj = new Outer.Inner();`
+		`obj.msg();`
+
+		`System.out.println(inner.getNum());`
+
+		`// Anonymous inner`
+		`AnonymousInner anonyinner = new AnonymousInner() {`
+			`public void mymethod() {`
+				`System.out.println("anonymous inner class");`
+			`}`
+		`};`
+		`anonyinner.mymethod();`
+	`}`
+`}`
+		
+		     
 Access modifiers
 Non Access modifiers    
       
