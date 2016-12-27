@@ -1,6 +1,9 @@
 Welcome to the Java Avenger Series!
 
-In this series, I will discuss on the following
+In this series, I will discuss on the following with  WHW approach
+
+![](https://javaavengersiva.files.wordpress.com/2016/12/whw.png)
+
 
 **Java/Java EE**
 * Core java
