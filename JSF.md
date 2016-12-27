@@ -75,3 +75,23 @@ A managed bean is a backing bean that has been registered with JSF (in faces-con
 		FacesContext fc = FacesContext.getCurrentInstance();
 		String id = (String) fc.getExternalContext().getRequestParameterMap().get("id");
 
+
+
+What are difference tags in JSF
+
+    Basic JSF Tags     h:inputText,h:selectBooleanCheckbox,h:selectManyCheckbox,h:commandButton
+    Facelets Tags      Templates  <ui:insert ; define ; include ; composition
+    Convertor Tags     f:convertNumber , f:convertDateTime ,  
+                       implementing getAsObject() and getAsString() methods in  Converter 
+    Validator Tags     f:validateLength , f:validateLongRange ,  f:validateRegex
+                       Implement validate() in Validator 
+    DataTable 
+
+		<h:dataTable value="#{userData.employees}" var="employee"
+		styleClass="employeeTable"
+		headerClass="employeeTableHeader"
+		rowClasses="employeeTableOddRow,employeeTableEvenRow">
+		<h:column>    				
+		   <f:facet name="header">Name</f:facet>    				
+		   #{employee.name}
+		</h:column>
