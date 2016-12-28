@@ -24,6 +24,20 @@ Object(instance of a class) is an entity of a Class used for a specific purpose
 
      It works on the principal of Delegation Hierarchy 
 
+
+
+
+**Static class loading:**
+
+Classes are statically loaded with Java’s “new” operator. 
+
+            Class ref = new Class()
+
+**Dynamic class loading:**
+ 
+           Class.forName (String className); //static method which returns a Class 
+
+
 **ClassNotFoundException Vs NoClassDefFoundError  (class is not found at run time)**
 
 `When you loading dynamically using Class.forName() or loadClass() or findSystemClass() methods, we get ClassNotFoundException. This is a checked exception and compiler forces you to catch the exception.`
