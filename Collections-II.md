@@ -1,14 +1,46 @@
 What are different implementations available?
 
-* ArrayList
-* LinkeList
-* Vector *
-* HashSet
-* LinkedHashSet
-* TreeSet
-* HashMap
-* LinkedHashMap
-* HashTable *
+List
+
+      ArrayList
+      LinkedList
+      Vector *
+
+Set
+
+     HashSet
+     LinkedHashSet
+     TreeSet
+
+Map
+
+    HashMap
+    LinkedHashMap
+    TreeMap
+    HashTable *
+
+How to choose the collections?
+
+**Duplicate entries are allowed**
+
+Write once and read many times without insertions/deletions       - ArrayList (as accessed by index, its fast)
+If we have more insertions/deletions                              - LinkedList (Uses more memory and slow)
+
+**When you don't want duplicates**
+
+Stores randomly  - HashSet
+
+Insertion Oder   - LinkedHashSet
+
+Sorted Order     - TreeSet
+
+**When you have key value pairs**
+
+Stores randomly  - HashMap
+
+Insertion Oder   - LinkedHashMap
+
+Sorted Order     - TreeMap
 
 **Benefit of generics in Collections?**
 
