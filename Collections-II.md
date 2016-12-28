@@ -186,5 +186,22 @@ Now that you have seen the concurrent modification exception, Can you tell me wh
 **Synchronized Collections**
 
 
+         Map myMap = Collections.synchronizedMap (myMap);
+         List myList = Collections.synchronizedList (myList); 
+
+
+**User defined key class for storing objects in the Hashmaps or Hashtables, what methods do you**
+**have to provide or override (i.e. method overriding)**
+
+You should override the equals() and hashCode() methods from the Object class
+
+You must override hashCode() in every class that overrides equals(). Failure to do so will result in a violation of the general contract for Object.hashCode(), which will prevent your class from functioning properly in conjunction with all hash-based collections, including HashMap, HashSet, and Hashtable.
+
+
+If two objects have the same hashcode then they are NOT necessarily equal. Otherwise you will have discovered the perfect hash function. 
+But the opposite is true - if the objects are equal ,then they must have the same hashcode.
+
+
+
 
 Source: https://www3.ntu.edu.sg/home/ehchua/programming/java/J5c_Collection.html
