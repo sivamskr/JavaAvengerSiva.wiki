@@ -1,15 +1,15 @@
 **Java Design Patterns (SCB)**
 
 ***
-**Structural**
+**Structural (Composition)**
 
 ***
 
-**Creational**
+**Creational(Creation)**
 
 ***
 
-**Behavioral**
+**Behavioral(Communication)**
 
 ***
 ***
